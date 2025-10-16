@@ -3,7 +3,7 @@
 vlsm_planner.py
 
 VLSM Subnet Planner
-Author: [Your Name]
+Author: freakyjonas
 License: MIT
 Description:
   Plan VLSM subnets for a given base network.
